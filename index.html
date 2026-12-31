@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>Explore the beauty of the world</p>
+    </header>
+
+    <main>
+
+        <section class="gallery-section">
+
+            <h2>Explore Photos</h2>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="nature">Nature</button>
+                <button class="filter-btn" data-category="animals">Animals</button>
+                <button class="filter-btn" data-category="architecture">Architecture</button>
+            </div>
+
+            <div class="gallery" id="gallery">
+
+                <!-- Images will be added using JavaScript -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeBtn">&times;</button>
+
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+
+        <img src="" alt="Selected gallery image" id="lightboxImage">
+
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
